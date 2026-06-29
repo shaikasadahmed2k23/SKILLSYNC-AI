@@ -3,6 +3,19 @@
 Read the **bold "SAY THIS"** lines out loud while running the command right after.
 Everything else is for your own understanding, not to be read aloud.
 
+> ⚠️ **CRITICAL — READ THIS FIRST:**
+> Anywhere you see something like `<PR_ID_HERE>` or `<TICKET_ID_HERE>` in a
+> command below — that is NOT something to type literally. It means:
+> "put the real `id` here that you got back from the `record create`
+> command right before it." The `id` looks like a long string of letters
+> and numbers, e.g. `0953e956-3c76-4a5c-93c5-32e01ca55b14`. Copy that exact
+> value from the previous command's output and paste it in place of the
+> whole `<...>` placeholder, including removing the `<` and `>` and
+> `_HERE` text. If you ever see literal text like `<PR_ID_HERE>` in a
+> command's output afterward (in the `intake:` section), that's a sign
+> the substitution didn't happen — stop, create a fresh record, and copy
+> its real id carefully this time.
+
 ---
 
 ## PART 1 — Opening (show the dashboard)
